@@ -1,0 +1,38 @@
+1 how do you minimize starting time of application
+2 how do you identify n+1 query and how will you optimize 
+3 how indexing internally work how do you find indexing to be done on any specific element
+4 how do you manage jwt in microservices
+5 difference between collable and runnable interface
+7 difference between double equals and equals method
+8  what will be output of this
+		int a=10, b=0;
+		try 
+		{
+			int c = a/b;
+			
+		}finally 
+		{
+			System.out.println("run fine");
+		}
+9 what will be output of this :
+		List<Integer> al = Arrays.asList(1,2,3,4,5);
+		al.stream().filter(a->a%2==0).map(a->a*a).reduce(0,Integer::sum);
+
+10 what will be output of this:
+
+		String o1 = "java";
+		String o2 = new String("java");
+		String o3 = "java";
+		
+		System.out.println(o1==o2);
+		System.out.println(o1==o3);
+		System.out.println(o1.equals(o3));
+11 
+-- Given Employees(id, name, department_id, salary) and Departments(id, name), write a query returning the 
+-- department-wise second-highest salary along with the department name, correctly handling salary ties. 
+-- Return all
+--  employees having 
+-- the second-highest distinct salary in each department. Departments with less than two distinct salaries
+--  can be ignored.
+
+12 Implement a thread-safe in-memory LRU cache with a maximum capacity of 100 entries, supporting get() and put() operations.
